@@ -1,0 +1,23 @@
+{
+  "name": "degup-mom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord meeting recorder that posts AI minutes for Degup",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=22.12"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.2",
+    "@google/genai": "^3.9.0",
+    "@snazzah/davey": "^0.1.9",
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10",
+    "opusscript": "^0.0.8",
+    "prism-media": "^1.3.5"
+  }
+}
