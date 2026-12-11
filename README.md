@@ -2,7 +2,7 @@
 
 Discord bot that records voice meetings and posts minutes to `#minutes-of-meeting`.
 
-**Pipeline:** Discord voice (DAVE E2EE) → per-speaker Opus → ffmpeg (`/tmp/meetings/<session>/<userId>.ogg`, mono 16 kHz Opus) → Groq Whisper (`whisper-large-v3-turbo`) → merged, speaker-labelled transcript → Gemini 2.5 Flash JSON minutes → embed + transcript thread.
+**Pipeline:** Discord voice (DAVE E2EE) → per-speaker Opus → ffmpeg (`/tmp/meetings/<session>/<userId>.ogg`, mono 16 kHz Opus) → Groq Whisper (`whisper-large-v3-turbo`) → merged, speaker-labelled transcript → Gemini 3.5 Flash-Lite (`gemini-3.5-flash-lite`) JSON minutes → embed + transcript thread.
 
 ## Usage
 
